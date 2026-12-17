@@ -430,6 +430,19 @@ Harbour Masters source port based on the Paper Mario decompilation. Download a r
 </details>
 
 <details>
+<summary><strong>Turok: Rage Wars</strong></summary>
+
+### ⭐ [MonkeyWars](https://github.com/MoAttic/MonkeyWars)
+
+Native port built from the matching N64 decompilation with GUI setup installers for Windows, Linux, and Android. Bring your own ROM.
+
+#### Project(s)
+
+- [MoAttic: RageWarsDecomp](https://github.com/MoAttic/RageWarsDecomp)
+
+</details>
+
+<details>
 <summary><strong>Donkey Kong 64</strong></summary>
 
 ### ⭐ [Donkey Kong 64: Recompiled](https://github.com/Rainchus/Donkey-Kong-64-Recompiled)
@@ -639,6 +652,19 @@ Enhanced native PC port based on reverse engineering of the original PlayStation
 ### ⭐ [Yu-Gi-Oh-Forbidden-Memories-Recompiled](https://github.com/Unchiga/Yu-Gi-Oh-Forbidden-Memories-Recompiled)
 
 Native PlayStation recompilation with an end-user-friendly setup.
+
+</details>
+
+<details>
+<summary><strong>TimeSplitters</strong></summary>
+
+### ⭐ [DutyFree2000](https://github.com/MoAttic/DutyFree2000)
+
+Native port built from the matching PlayStation 2 decompilation with GUI setup installers for Windows, Linux, and Android. Bring your own disc image. **Unstable early release.**
+
+#### Project(s)
+
+- [MoAttic: TimeSplittersDecomp](https://github.com/MoAttic/TimeSplittersDecomp)
 
 </details>
 
