@@ -772,6 +772,15 @@ Native Xbox 360 static recompilation for Windows. The launcher installs the game
 
 </details>
 
+<details>
+<summary><strong>Dragon Ball: Raging Blast 2</strong></summary>
+
+### ⭐ [Raging Blast 2 PC Port](https://github.com/mitch030504/rb2-pc-port-fixed)
+
+Native Xbox 360 static recompilation for Windows and Linux (Wayland). Extract the release, select your own disc image, and the launcher builds the game from it once. Includes a mod manager. **Preview:** needs the first USA release of the disc (media ID 04AE7616); the Windows version has only been tested through Proton.
+
+</details>
+
 ---
 
 ## 🌀 SEGA
