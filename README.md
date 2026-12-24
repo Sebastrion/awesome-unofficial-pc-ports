@@ -772,6 +772,32 @@ Native Xbox 360 static recompilation for Windows. The launcher installs the game
 
 </details>
 
+<details>
+<summary><strong>Crackdown</strong></summary>
+
+### ⭐ [Crackdown Co-op Edition](https://github.com/Mitchell-Monte/crackdown-xbox360-recompiled)
+
+Native Xbox 360 static recompilation for Windows, a fork of saulob's port that adds two-player co-op on one PC, in split screen or on two monitors. Extract the release, install the game from your own disc image and Title Update 6, then run `Setup Co-op.bat`.
+
+#### Project(s)
+
+- [Crackdown PC port by saulob](https://github.com/saulob/crackdown-xbox360-recompiled)
+
+</details>
+
+<details>
+<summary><strong>Crackdown 2</strong></summary>
+
+### ⭐ [Crackdown 2 Co-op Edition](https://github.com/Mitchell-Monte/crackdown-2-recomp)
+
+Native Xbox 360 static recompilation for Windows, a fork of Crackdown 2 Recomp that adds two-player co-op on one PC, in split screen or on two monitors. Extract the release, run `Setup Co-op.bat` and pick your own disc image and title update, then run `Start Co-op.bat`.
+
+#### Project(s)
+
+- [Crackdown 2 Recomp by Jerrod (Unowa001) and contributors](https://github.com/pacific-city-recompiled/crackdown-2-recomp)
+
+</details>
+
 ---
 
 ## 🌀 SEGA
