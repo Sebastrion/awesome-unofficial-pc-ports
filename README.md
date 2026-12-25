@@ -647,6 +647,15 @@ Native PlayStation recompilation with an end-user-friendly setup.
 ## ❎ Xbox
 
 <details>
+<summary><strong>All-Pro Football 2K8</strong></summary>
+
+### [Alpines2k8Recomp](https://github.com/AlpineStatic/Alpines2k8Recomp)
+
+Native Windows static recompilation of the Xbox 360 version built with ReXGlue 0.13.1. Supply your own USA disc dump (`54540807`).
+
+</details>
+
+<details>
 <summary><strong>Forza Horizon</strong></summary>
 
 ### ⭐ [Pinyon Shift](https://github.com/arcanite24/pinyon-shift)
