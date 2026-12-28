@@ -873,7 +873,7 @@ A **lost 2006 J2ME game** that never officially released and was considered miss
 A Chinese **turn-based J2ME RPG**. The unofficial port adds an English interface, HD graphics, bug fixes and 12 optional content packs.
 
 ### ⭐ PC Port
-- **Windows, macOS, Linux and Android downloads** – https://github.com/xianliflc/java_port_games/releases/tag/chutang-v0.20.71
+- **Windows, macOS, Linux and Android downloads** – https://github.com/xianliflc/java_port_games/releases/tag/chutang-v0.20.72
 - **Play in a browser** – https://xianliflc.github.io/java_port_games/chutang/play/index.html
 
 ### 📰 Background Info
