@@ -887,7 +887,7 @@ A Chinese **turn-based J2ME RPG**. The unofficial port adds an English interface
 A Chinese **J2ME action RPG**. The unofficial port adds English text, HD graphics, bug fixes and 4 optional content packs.
 
 ### ⭐ PC Port
-- **Windows, macOS, Linux and Android downloads** – https://github.com/xianliflc/java_port_games/releases/tag/mojie-v0.1.21
+- **Windows, macOS, Linux and Android downloads** – https://github.com/xianliflc/java_port_games/releases/tag/mojie-v0.1.22
 - **Play in a browser** – https://xianliflc.github.io/java_port_games/mojie/play/index.html
 
 ### 📰 Background Info
