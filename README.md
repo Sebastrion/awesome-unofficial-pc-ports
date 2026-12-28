@@ -867,6 +867,34 @@ A **lost 2006 J2ME game** that never officially released and was considered miss
 
 </details>
 
+<details>
+<summary><strong>Chronicles of the Early Tang (初唐风云录)</strong></summary>
+
+A Chinese **turn-based J2ME RPG**. The unofficial port adds an English interface, HD graphics, bug fixes and 12 optional content packs.
+
+### ⭐ PC Port
+- **Windows, macOS, Linux and Android downloads** – https://github.com/xianliflc/java_port_games/releases/tag/chutang-v0.20.71
+- **Play in a browser** – https://xianliflc.github.io/java_port_games/chutang/play/index.html
+
+### 📰 Background Info
+- Port page with screenshots and install steps – https://xianliflc.github.io/java_port_games/chutang/index.en.html
+
+</details>
+
+<details>
+<summary><strong>Netherworld Chronicle: The Witch's Tale (魔界战纪-魔女奇缘)</strong></summary>
+
+A Chinese **J2ME action RPG**. The unofficial port adds English text, HD graphics, bug fixes and 4 optional content packs.
+
+### ⭐ PC Port
+- **Windows, macOS, Linux and Android downloads** – https://github.com/xianliflc/java_port_games/releases/tag/mojie-v0.1.21
+- **Play in a browser** – https://xianliflc.github.io/java_port_games/mojie/play/index.html
+
+### 📰 Background Info
+- Port page with screenshots and install steps – https://xianliflc.github.io/java_port_games/mojie/index.en.html
+
+</details>
+
 ---
 
 ## 🔧 Utilities
