@@ -884,7 +884,7 @@ A **turn-based J2ME RPG**. The unofficial port adds an English interface, HD gra
 <details>
 <summary><strong>Netherworld Chronicle: The Witch's Tale (魔界战纪-魔女奇缘)</strong></summary>
 
-A **J2ME action RPG**. The unofficial port adds English text, HD graphics, bug fixes and 4 optional content packs.
+A **J2ME action RPG**. The unofficial port adds English text, HD graphics, bug fixes and 4 optional content packs. More languages are planned.
 
 ### ⭐ PC Port
 - **Windows, macOS, Linux and Android downloads** – https://github.com/xianliflc/java_port_games/releases/tag/mojie-v0.1.22
