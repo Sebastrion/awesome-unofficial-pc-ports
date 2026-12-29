@@ -870,7 +870,7 @@ A **lost 2006 J2ME game** that never officially released and was considered miss
 <details>
 <summary><strong>Chronicles of the Early Tang (初唐风云录)</strong></summary>
 
-A **turn-based J2ME RPG**. The unofficial port adds an English interface, HD graphics, bug fixes and 12 optional content packs.
+A **turn-based J2ME RPG**. The unofficial port adds an English interface, HD graphics, bug fixes and 12 optional content packs. More languages are planned.
 
 ### ⭐ PC Port
 - **Windows, macOS, Linux and Android downloads** – https://github.com/xianliflc/java_port_games/releases/tag/chutang-v0.20.72
