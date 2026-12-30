@@ -456,6 +456,10 @@ Native PC port built from the completed Star Fox Adventures decompilation, with 
 #### Project(s)
 - [foxhollow](https://github.com/JackPriceBurns/foxhollow)
 
+### [Thornhollow](https://github.com/JAYHUD7/thornhollow)
+
+Native Windows port based on Foxhollow, with 60 to 240 FPS, HD textures, a 360° camera and photo mode. Unzip it, open the launcher and pick your own USA disc image.
+
 </details>
 
 <details>
