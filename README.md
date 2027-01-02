@@ -867,6 +867,48 @@ A **lost 2006 J2ME game** that never officially released and was considered miss
 
 </details>
 
+<details>
+<summary><strong>Chronicles of the Early Tang (初唐风云录)</strong></summary>
+
+A **turn-based J2ME RPG**. The unofficial port has seven languages, including English. It adds HD graphics, bug fixes and 12 optional content packs. More languages are planned.
+
+### ⭐ PC Port
+- **Windows, macOS, Linux and Android downloads** – https://github.com/xianliflc/java_port_games/releases/tag/chutang-v0.20.75
+- **Play in a browser** – https://xianliflc.github.io/java_port_games/chutang/play/index.html
+
+### 📰 Background Info
+- Port page with screenshots and install steps – https://xianliflc.github.io/java_port_games/chutang/index.en.html
+
+</details>
+
+<details>
+<summary><strong>Netherworld Chronicle: The Witch's Tale (魔界战纪-魔女奇缘)</strong></summary>
+
+A **J2ME action RPG**. The unofficial port has seven languages, including English. It adds HD graphics, bug fixes and 4 optional content packs. More languages are planned.
+
+### ⭐ PC Port
+- **Windows, macOS, Linux and Android downloads** – https://github.com/xianliflc/java_port_games/releases/tag/mojie-v0.1.24
+- **Play in a browser** – https://xianliflc.github.io/java_port_games/mojie/play/index.html
+
+### 📰 Background Info
+- Port page with screenshots and install steps – https://xianliflc.github.io/java_port_games/mojie/index.en.html
+
+</details>
+
+<details>
+<summary><strong>Hammer of the War God: Darkness Revived (战神之锤-黑暗复苏)</strong></summary>
+
+A **J2ME action RPG**. The unofficial port has seven languages, including English. It adds HD graphics, bug fixes, difficulty levels and a challenge mode. More languages are planned.
+
+### ⭐ PC Port
+- **Windows, macOS, Linux and Android downloads** – https://github.com/xianliflc/java_port_games/releases/tag/zhanshen-v0.4.3
+- **Play in a browser** – https://xianliflc.github.io/java_port_games/zhanshen/play/index.html
+
+### 📰 Background Info
+- Port page with screenshots and install steps – https://xianliflc.github.io/java_port_games/zhanshen/index.en.html
+
+</details>
+
 ---
 
 ## 🔧 Utilities
